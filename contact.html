@@ -5,18 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact — Ratner Early Detection Initiative</title>
 <link rel="icon" type="image/svg+xml" href="assets/logo/redi-red.svg">
-<script src="./support.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
+<!-- Fonts and tokens load here, in the real <head>, so they are fetched as soon as the
+     page starts loading rather than after the component runtime has rendered. The four
+     preloads are the only font files the pages use. -->
+<link rel="preload" as="font" type="font/ttf" crossorigin href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/assets/fonts/TTRationalistTrial-Bold.ttf">
+<link rel="preload" as="font" type="font/ttf" crossorigin href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/assets/fonts/TTRationalistTrial-Normal.ttf">
+<link rel="preload" as="font" type="font/ttf" crossorigin href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/assets/fonts/NeueHaasGroteskDisplayPro-55Roman.ttf">
+<link rel="preload" as="font" type="font/otf" crossorigin href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/assets/fonts/NeueHaasGroteskDisplayPro-75Bold.otf">
 <link rel="stylesheet" href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/tokens/fonts.css">
 <link rel="stylesheet" href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/figma-src/fig-tokens.css">
 <link rel="stylesheet" href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/figma-src/fig-typography.css">
 <link rel="stylesheet" href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/tokens/colors.css">
 <link rel="stylesheet" href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/tokens/typography.css">
 <link rel="stylesheet" href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/tokens/layout.css">
-<link rel="stylesheet" href="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/styles.css">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
 <script src="_ds/redi-design-system-ac846f6d-cb7b-4296-8793-eac7834df21b/_ds_bundle.js"></script>
 <style>
   *, *::before, *::after { box-sizing: border-box; }
